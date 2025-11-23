@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to HireBotX</title>
+  <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px 10px 0 0;
+        }
+        .content {
+            background: #f8fafc;
+            padding: 30px;
+            border-radius: 0 0 10px 10px;
+        }
+        .features {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #8b5cf6;
+        }
+        .cta-button {
+            display: inline-block;
+            background: #8b5cf6;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #64748b;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+<div class="header">
+  <h1>Welcome to HireBotX!</h1>
+  <p>Your Profile is Now Live in Our Talent Network</p>
+</div>
+
+<div class="content">
+  <p>Dear <span th:text="${candidateName}">Candidate</span>,</p>
+
+  <p>Welcome to HireBotX - the AI-powered recruitment platform that connects top talent
+    with exciting career opportunities!</p>
+
+  <div class="features">
+    <h3>What This Means For You:</h3>
+    <ul>
+      <li><strong>AI-Powered Matching:</strong> Our system automatically matches you with relevant job opportunities</li>
+      <li><strong>Multiple Platforms:</strong> Your profile is considered for positions across LinkedIn, Indeed, Naukri, and more</li>
+      <li><strong>Direct Contact:</strong> Employers can reach out to you directly through our platform</li>
+      <li><strong>Career Opportunities:</strong> Get matched with roles that align with your skills and aspirations</li>
+    </ul>
+  </div>
+
+  <p><strong>How It Works:</strong></p>
+  <ol>
+    <li>AI scans your profile and matches you with suitable jobs</li>
+    <li>Employers review matched candidates and send interview invitations</li>
+    <li>You receive opportunities directly via email or WhatsApp</li>
+    <li>Respond directly to opportunities you're interested in</li>
+  </ol>
+
+  <div style="text-align: center;">
+    <a href="#" class="cta-button">Update Your Profile</a>
+  </div>
+
+  <p><strong>Keep Your Profile Updated:</strong><br>
+    To ensure you receive the most relevant opportunities, please keep your profile,
+    skills, and preferences up to date.</p>
+
+  <p>We're excited to help you discover your next career opportunity!</p>
+
+  <p>Best regards,<br>
+    The HireBotX Team</p>
+</div>
+
+<div class="footer">
+  <p>HireBotX - AI-Powered Recruitment Automation</p>
+  <p>&copy; 2024 HireBotX. All rights reserved.</p>
+</div>
+</body>
+</html>

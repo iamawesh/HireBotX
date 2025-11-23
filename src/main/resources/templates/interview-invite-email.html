@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interview Invitation</title>
+  <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px 10px 0 0;
+        }
+        .content {
+            background: #f8fafc;
+            padding: 30px;
+            border-radius: 0 0 10px 10px;
+        }
+        .interview-details {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #10b981;
+        }
+        .cta-button {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #64748b;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+<div class="header">
+  <h1>Interview Invitation</h1>
+  <p>You're moving to the next stage!</p>
+</div>
+
+<div class="content">
+  <p>Dear <span th:text="${candidateName}">Candidate</span>,</p>
+
+  <p>Thank you for your interest in the <strong th:text="${jobTitle}">Position</strong>
+    role at <strong th:text="${companyName}">Company</strong>. We were very impressed
+    with your background and would like to invite you for an interview.</p>
+
+  <div class="interview-details">
+    <h3>Interview Details</h3>
+    <div th:utext="${interviewDetails}">
+      <p><strong>Date:</strong> To be scheduled</p>
+      <p><strong>Duration:</strong> 45-60 minutes</p>
+      <p><strong>Format:</strong> Video Call</p>
+      <p><strong>Interviewer:</strong> Hiring Manager</p>
+    </div>
+  </div>
+
+  <p>Please let us know your availability for the next few days, and we'll send you
+    a calendar invitation with the meeting details.</p>
+
+  <div style="text-align: center;">
+    <a href="#" class="cta-button">Confirm Availability</a>
+  </div>
+
+  <p><strong>Preparation Tips:</strong></p>
+  <ul>
+    <li>Review the job description</li>
+    <li>Prepare examples of your relevant experience</li>
+    <li>Have questions ready for the interviewer</li>
+    <li>Test your video/audio equipment beforehand</li>
+  </ul>
+
+  <p>We look forward to speaking with you!</p>
+
+  <p>Best regards,<br>
+    The Hiring Team<br>
+    <span th:text="${companyName}">Company Name</span></p>
+</div>
+
+<div class="footer">
+  <p>This interview invitation was sent via HireBotX AI Recruitment Platform</p>
+  <p>&copy; 2024 HireBotX. All rights reserved.</p>
+</div>
+</body>
+</html>

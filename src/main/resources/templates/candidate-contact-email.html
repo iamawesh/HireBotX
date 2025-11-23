@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exciting Career Opportunity</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px 10px 0 0;
+        }
+        .content {
+            background: #f8fafc;
+            padding: 30px;
+            border-radius: 0 0 10px 10px;
+        }
+        .job-details {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #2563eb;
+        }
+        .cta-button {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #64748b;
+            font-size: 14px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+<div class="header">
+    <h1>Exciting Career Opportunity</h1>
+    <p>We think you'd be a great fit!</p>
+</div>
+
+<div class="content">
+    <div class="logo">HireBotX</div>
+
+    <p>Dear <span th:text="${candidateName}">Candidate</span>,</p>
+
+    <p>We came across your profile and were impressed by your skills and experience.
+        We believe you would be an excellent fit for the following position:</p>
+
+    <div class="job-details">
+        <h3 th:text="${jobTitle}">Job Title</h3>
+        <p><strong>Company:</strong> <span th:text="${companyName}">Company Name</span></p>
+        <p th:text="${jobDescription}">Job description goes here...</p>
+    </div>
+
+    <p>If you're interested in exploring this opportunity, please click the button below
+        to let us know and share your resume.</p>
+
+    <div style="text-align: center;">
+        <a href="#" class="cta-button">I'm Interested</a>
+    </div>
+
+    <p><strong>Why consider this role?</strong></p>
+    <ul>
+        <li>Competitive salary and benefits</li>
+        <li>Growth and learning opportunities</li>
+        <li>Great work environment</li>
+        <li>Chance to work on exciting projects</li>
+    </ul>
+
+    <p>If this opportunity doesn't align with your current goals, no problem!
+        We'll keep your profile for future roles that might be a better fit.</p>
+
+    <p>Best regards,<br>
+        The HireBotX Team<br>
+        <span th:text="${companyName}">Company Name</span></p>
+</div>
+
+<div class="footer">
+    <p>This email was sent via HireBotX AI Recruitment Platform</p>
+    <p>If you wish to unsubscribe from future communications,
+        <a href="#">click here</a></p>
+    <p>&copy; 2024 HireBotX. All rights reserved.</p>
+</div>
+</body>
+</html>
